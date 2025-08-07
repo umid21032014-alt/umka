@@ -1,0 +1,15 @@
+.hello{
+    margin-left: 70px;
+    background-color: aqua;
+    border: 3px solid green;
+    border-radius: 20px;
+    border-width: 30px;
+    margin: 100px;
+}
+p{
+    background-color: red;
+    border: 4px solid black;
+border-radius: 20px;
+border-width: 30px;
+padding: 100px;
+}
